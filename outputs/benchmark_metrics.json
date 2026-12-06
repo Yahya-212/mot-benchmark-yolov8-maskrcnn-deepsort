@@ -1,0 +1,32 @@
+{
+    "yolov8_deepsort": {
+        "detector": "yolov8",
+        "frames_processed": 120,
+        "total_time_s": 25.320632299873978,
+        "avg_fps": 20.502775984949086,
+        "median_fps": 22.31651647851176,
+        "avg_detector_latency_ms": 23.346240828201797,
+        "avg_tracker_latency_ms": 185.64236667589284,
+        "avg_total_latency_ms": 208.9946633360038,
+        "p95_total_latency_ms": 177.14936004485932,
+        "avg_detections_per_frame": 6.825,
+        "avg_active_tracks": 7.491666666666666,
+        "total_unique_tracks": 11,
+        "peak_vram_mb": 372.04296875
+    },
+    "maskrcnn_deepsort": {
+        "detector": "maskrcnn",
+        "frames_processed": 120,
+        "total_time_s": 52.39036670001224,
+        "avg_fps": 3.904818047200571,
+        "median_fps": 4.234377004131343,
+        "avg_detector_latency_ms": 207.64249666632773,
+        "avg_tracker_latency_ms": 226.61346333334222,
+        "avg_total_latency_ms": 434.26431417271186,
+        "p95_total_latency_ms": 654.574735020278,
+        "avg_detections_per_frame": 10.691666666666666,
+        "avg_active_tracks": 15.291666666666666,
+        "total_unique_tracks": 26,
+        "peak_vram_mb": 870.18359375
+    }
+}
